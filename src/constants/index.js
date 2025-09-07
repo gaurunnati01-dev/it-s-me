@@ -229,15 +229,16 @@ export const mySocials = [
     href: "",
     icon: "/assets/socials/whatsApp.svg",
   },
-  {
-    name: "Github",
-    href: "https://github.com/gaurunnati01_dev",
-    icon: "/assets/socials/github.svg",
-  },
+  
   {
     name: "Instagram",
     href: "",
     icon: "/assets/socials/instagram.svg",
+  },
+  {
+    name: "LinkedIn",
+    href: "",
+    icon: "/assets/socials/linkedin.svg",
   },
 ];
 

@@ -14,13 +14,18 @@ function Navigation() {
         </a>
       </li>
       <li className="nav-li">
-        <a className="nav-link" href="#work">
-          Work
+        <a className="nav-link" href="#projects">
+          projects
         </a>
       </li>
       <li className="nav-li">
         <a className="nav-link" href="#contact">
           Contact
+        </a>
+      </li>
+        <li className="nav-li">
+        <a className="nav-link" href="https://github.com/gaurunnati01-dev">
+          GitHub
         </a>
       </li>
     </ul>
