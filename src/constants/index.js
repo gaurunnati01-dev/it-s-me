@@ -9,9 +9,9 @@ export const myProjects = [
       "Designed a responsive frontend with Tailwind CSS, enhancing user experience.",
       "It's UI is full of animated videos, reels, and smooth scrolling.",
     ],
-    href: "public\\assets\\projects\\rejouice clone.png",
-    logo: "public\\assets\\projects\\rejouice clone.png",
-    image: "public\\assets\\projects\\rejouice clone.png",
+    href: "public/assets/projects/rejouice-clone.png",
+    logo: "public/assets/projects/rejouice-clone.png",
+    image: "public/assets/projects/rejouice-clone.png",
     tags: [
       {
         id: 1,
@@ -41,9 +41,9 @@ export const myProjects = [
       "Designed a responsive frontend with Tailwind CSS, React, enhancing user experience.",
       "It's UI is full of attractive images, and smooth scrolling.",
     ],
-    href: "public\\assets\\projects\\72.png",
-    logo: "public\\assets\\projects\\72.png",
-    image: "public\\assets\\projects\\72.png",
+    href: "public/assets/projects/72.png",
+    logo: "public/assets/projects/72.png",
+    image: "public/assets/projects/72.png",
     tags: [
       {
         id: 1,
@@ -75,9 +75,9 @@ export const myProjects = [
       "Developed a React-based frontend with Tailwind CSS for a sleek user experience.",
       
     ],
-    href: "public\\assets\\projects\\gaming site clone.png",
-    logo: "public\\assets\\projects\\gaming site clone.png",
-    image: "public\\assets\\projects\\gaming site clone.png",
+    href: "public/assets/projects/gaming-site-clone.png",
+    logo: "public/assets/projects/gaming-site-clone.png",
+    image: "public/assets/projects/gaming-site-clone.png",
     tags: [
       {
         id: 1,
@@ -112,9 +112,9 @@ export const myProjects = [
       "Optimized performance for seamless animations across devices.",
       "Collaborated with designers to create visually appealing layouts.",
     ],
-    href: "public\\assets\\projects\\locomotive effect.png",
-    logo: "public\\assets\\projects\\locomotive effect.png",
-    image: "public\\assets\\projects\\locomotive effect.png",
+    href: "public/assets/projects/locomotive-effect.png",
+    logo: "public/assets/projects/locomotive-effect.png",
+    image: "public/assets/projects/locomotive-effect.png",
     tags: [
       {
         id: 1,
@@ -149,9 +149,9 @@ export const myProjects = [
       "Optimized performance for seamless animations across devices.",
       "Collaborated with designers to create visually appealing layouts.",
     ],
-    href: "public\\assets\\projects\\responsive site.png",
-    logo: "public\\assets\\projects\\responsive site.png",
-    image: "public\\assets\\projects\\responsive site.png",
+    href: "public/assets/projects/responsive-site.png",
+    logo: "public/assets/projects/responsive-site.png",
+    image: "public/assets/projects/responsive-site.png",
     tags: [
       {
         id: 1,
@@ -187,9 +187,9 @@ export const myProjects = [
       "Optimized page speed using Vite.js for fast builds.",
       "Implemented custom widgets and plugin compatibility for extended functionality.",
     ],
-    href: "public\\assets\\projects\\face detector.png",
-    logo: "public\\assets\\projects\\face detector.png",
-    image: "public\\assets\\projects\\face detector.png",
+    href: "public/assets/projects/face-detector.png",
+    logo: "public/assets/projects/face-detector.png",
+    image: "public/assets/projects/face-detector.png",
     tags: [
       {
         id: 1,
@@ -227,9 +227,9 @@ export const myProjects = [
       "Developed that management system using html,css,react,vite plugin",
             "Developed a local storage for the backend in which task assign to the emplooyes in the form of array",
     ],
-    href: "public\\assets\\projects\\management system.png",
-    logo: "public\\assets\\projects\\management system.png",
-    image: "public\\assets\\projects\\management system.png",
+    href: "public/assets/projects/management-system.png",
+    logo: "public/assets/projects/management-system.png",
+    image: "public/assets/projects/management-system.png",
     tags: [
       {
         id: 1,
