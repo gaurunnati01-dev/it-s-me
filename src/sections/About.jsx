@@ -7,23 +7,24 @@ import { Frameworks } from "../components/Frameworks";
 const About = () => {
   const grid2Container = useRef();
   return (
-    <section className="c-space section-spacing" id="about">
+    <section className="c-space section-spacing" id="about" style={{ scrollMarginTop: "60px" }}>
       <h2 className="text-heading">About Me</h2>
       <div className="grid grid-cols-1 gap-4 md:grid-cols-6 md:auto-rows-[18rem] mt-12">
         {/* Grid 1 */}
-        <div className="flex items-end grid-default-color grid-1">
+        <div className="flex items-end grid-default-color grid-1 relative overflow-hidden">
           <img
-            src="assets/coding-pov.png"
-            className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
+            src="/assets/coding-pov.png"
+            alt="Coding point of view"
+            className="absolute opacity-50 md:opacity-80 scale-125 md:scale-150 -right-10 -top-5 md:right-0 md:top-0 object-contain pointer-events-none transition-transform duration-500 hover:scale-160"
           />
-          <div className="z-10">
-            <p className="headtext">Hello, I'm Unnati Gaur</p>
-            <p className="subtext">
+          <div className="z-10 relative p-2">
+            <p className="headtext font-bold text-white">Hello, I'm Unnati Gaur</p>
+            <p className="subtext text-neutral-300">
               At present, I am developing my frontend and backend development
-              skills to deliver dynamic software and web applications.
+              skills to deliver dynamic software and responsive web applications with clean, intuitive architecture.
             </p>
           </div>
-          <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
+          <div className="absolute inset-x-0 pointer-events-none bottom-0 h-2/3 bg-gradient-to-t from-midnight via-midnight/60 to-transparent" />
         </div>
         {/* Grid 2 */}
         <div className="grid-default-color grid-2">
@@ -61,30 +62,30 @@ const About = () => {
             />
             <Card
               style={{ rotate: "30deg", top: "70%", left: "70%" }}
-              image="assets/logos/csharp-pink.png"
+              image="/assets/logos/csharp-pink.png"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "70%", left: "25%" }}
-              image="assets/logos/dotnet-pink.png"
+              image="/assets/logos/dotnet-pink.png"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "5%", left: "10%" }}
-              image="assets/logos/blazor-pink.png"
+              image="/assets/logos/blazor-pink.png"
               containerRef={grid2Container}
             />
           </div>
         </div>
         {/* Grid 3 */}
-        <div className="grid-black-color grid-3">
-          <div className="z-10 w-[50%]">
-            <p className="headtext">Time Zone</p>
-            <p className="subtext">
-              I'm based in Mars, and open to remote work worldwide
+        <div className="grid-black-color grid-3 relative overflow-hidden">
+          <div className="z-10 w-full sm:w-[55%]">
+            <p className="headtext font-bold text-white">Time Zone & Location</p>
+            <p className="subtext text-neutral-300">
+              Based in India (IST), open to worldwide remote collaborations and agile global teams.
             </p>
           </div>
-          <figure className="absolute left-[30%] top-[10%]">
+          <figure className="absolute -right-10 -bottom-10 sm:right-0 sm:top-4 opacity-80 sm:opacity-100 pointer-events-none">
             <Globe />
           </figure>
         </div>
@@ -98,15 +99,15 @@ const About = () => {
           </div>
         </div>
         {/* Grid 5 */}
-        <div className="grid-default-color grid-5">
-          <div className="z-10 w-[50%]">
-            <p className="headText">Tech Stack</p>
-            <p className="subtext">
-              I specialize in a variety of languages, frameworks, and tools that
-              allow me to build robust and scalable applications
+        <div className="grid-default-color grid-5 relative overflow-hidden">
+          <div className="z-10 w-full sm:w-[45%]">
+            <p className="headtext font-bold text-white">Tech Stack</p>
+            <p className="subtext text-neutral-300">
+              I specialize in a variety of modern languages, frameworks, and tools that
+              allow me to build robust, animated, and scalable applications.
             </p>
           </div>
-          <div className="absolute inset-y-0 md:inset-y-9 w-full h-full start-[50%] md:scale-125">
+          <div className="absolute inset-y-0 right-0 w-full sm:w-[55%] flex items-center justify-center pointer-events-none">
             <Frameworks />
           </div>
         </div>

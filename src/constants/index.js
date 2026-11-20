@@ -1,21 +1,24 @@
 export const myProjects = [
   {
     id: 1,
-    title: "UI cloning of REJOUICE",
+    title: "UI Cloning of REJOUICE",
+    category: "Creative Frontend",
+    featured: true,
     description:
-      "Facilitates purchases from international websites like Amazon and eBay, allowing customers to shop from these sites and have products delivered domestically.",
+      "A high-fidelity recreation of the award-winning Rejouice digital agency website, showcasing luxury branding, kinetic typography, and fluid scroll interactions.",
     subDescription: [
-      "It is an interactive website which has so many properties of CSS",
-      "Designed a responsive frontend with Tailwind CSS, enhancing user experience.",
-      "It's UI is full of animated videos, reels, and smooth scrolling.",
+      "Crafted an interactive user experience combining modern CSS techniques and responsive layout styling.",
+      "Designed a responsive frontend with Tailwind CSS and React, enhancing overall aesthetics.",
+      "UI is enriched with animated visual reels, smooth micro-interactions, and reactive motion.",
     ],
-    href: "public/assets/projects/rejouice-clone.png",
-    logo: "public/assets/projects/rejouice-clone.png",
-    image: "public/assets/projects/rejouice-clone.png",
+    href: "https://github.com/gaurunnati01-dev",
+    liveDemo: "https://github.com/gaurunnati01-dev",
+    logo: "/assets/projects/rejouice-clone.png",
+    image: "/assets/projects/rejouice-clone.png",
     tags: [
       {
         id: 1,
-        name: "Tailwindcss",
+        name: "TailwindCSS",
         path: "/assets/logos/tailwindcss.svg",
       },
       {
@@ -28,60 +31,63 @@ export const myProjects = [
         name: "React",
         path: "/assets/logos/react.svg",
       },
-      
-    ],
-  },
-   {
-    id: 2,
-    title: "UI cloning of k72",
-    description:
-      "Agence K72 is a dynamic Montreal-based creative and communication agency known for agile, emotionally resonant marketing and brand strategy.",
-    subDescription: [
-      "It is an interactive website which has so many properties of css and react libraries",
-      "Designed a responsive frontend with Tailwind CSS, React, enhancing user experience.",
-      "It's UI is full of attractive images, and smooth scrolling.",
-    ],
-    href: "public/assets/projects/72.png",
-    logo: "public/assets/projects/72.png",
-    image: "public/assets/projects/72.png",
-    tags: [
-      {
-        id: 1,
-        name: "Tailwindcss",
-        path: "/assets/logos/tailwindcss.svg",
-      },
-      {
-        id: 2,
-        name: "HTML5",
-        path: "/assets/logos/html5.svg",
-      },
-      {
-        id: 3,
-        name: "React",
-        path: "/assets/logos/react.svg",
-      },
-      
     ],
   },
   {
     id: 2,
-    title: "GTA-5 a gaming website landing page clone",
+    title: "UI Cloning of K72 Agency",
+    category: "Creative Frontend",
+    featured: true,
     description:
-      "A gaming website landing page clone inspired by GTA-5, featuring interactive elements and responsive design.",
+      "Agence K72 is a dynamic Montreal-based creative and communication agency known for agile, emotionally resonant marketing and brand strategy.",
     subDescription: [
-      "Recreated the GTA-5 landing page with pixel-perfect accuracy.",
-      "Implemented interactive UI components using React and Tailwind CSS.",
-      "Ensured responsiveness across devices for a seamless user experience.",
-      "Developed a React-based frontend with Tailwind CSS for a sleek user experience.",
-      
+      "Built an interactive website utilizing modern CSS layouts and React animation ecosystems.",
+      "Designed a responsive frontend with Tailwind CSS and React for seamless cross-device browsing.",
+      "UI highlights include engaging imagery, clean grid typography, and smooth transitions.",
     ],
-    href: "public/assets/projects/gaming-site-clone.png",
-    logo: "public/assets/projects/gaming-site-clone.png",
-    image: "public/assets/projects/gaming-site-clone.png",
+    href: "https://github.com/gaurunnati01-dev",
+    liveDemo: "https://github.com/gaurunnati01-dev",
+    logo: "/assets/projects/72.png",
+    image: "/assets/projects/72.png",
     tags: [
       {
         id: 1,
-        name: "HTML-5",
+        name: "TailwindCSS",
+        path: "/assets/logos/tailwindcss.svg",
+      },
+      {
+        id: 2,
+        name: "HTML5",
+        path: "/assets/logos/html5.svg",
+      },
+      {
+        id: 3,
+        name: "React",
+        path: "/assets/logos/react.svg",
+      },
+    ],
+  },
+  {
+    id: 3,
+    title: "GTA-5 Gaming Website Clone",
+    category: "Web & Gaming UI",
+    featured: false,
+    description:
+      "An immersive gaming website landing page clone inspired by GTA-5, featuring dynamic banner interactions and high-octane responsive styling.",
+    subDescription: [
+      "Recreated the iconic GTA-5 aesthetic with sharp visual hierarchy and thematic styling.",
+      "Implemented interactive UI components and hover states using React and Tailwind CSS.",
+      "Ensured full mobile and desktop responsiveness with fast Vite-powered builds.",
+      "Optimized assets and component layout for snappy user feedback.",
+    ],
+    href: "https://github.com/gaurunnati01-dev",
+    liveDemo: "https://github.com/gaurunnati01-dev",
+    logo: "/assets/projects/gaming-site-clone.png",
+    image: "/assets/projects/gaming-site-clone.png",
+    tags: [
+      {
+        id: 1,
+        name: "HTML5",
         path: "/assets/logos/html5.svg",
       },
       {
@@ -102,19 +108,22 @@ export const myProjects = [
     ],
   },
   {
-    id: 3,
-    title: "Make an attractive website using locomotive libraries of JavaScript",
+    id: 4,
+    title: "Smooth Motion & Locomotive Web Experience",
+    category: "Motion & Animation",
+    featured: true,
     description:
-      "A visually engaging website leveraging Locomotive Scroll and GSAP for smooth animations and scroll-based interactions.",
+      "A visually engaging web experience leveraging smooth scrolling concepts and GSAP transitions for effortless storytelling.",
     subDescription: [
-      "Utilized Locomotive Scroll for smooth scrolling effects and enhanced user experience.",
-      "Implemented GSAP animations for dynamic and interactive UI elements.",
-      "Optimized performance for seamless animations across devices.",
-      "Collaborated with designers to create visually appealing layouts.",
+      "Integrated smooth scrolling physics and dynamic reveal interactions.",
+      "Leveraged GSAP animation concepts for fluid timeline choreography.",
+      "Enhanced user immersion with responsive layouts and modern typography.",
+      "Crafted modular components ready for complex content structures.",
     ],
-    href: "public/assets/projects/locomotive-effect.png",
-    logo: "public/assets/projects/locomotive-effect.png",
-    image: "public/assets/projects/locomotive-effect.png",
+    href: "https://github.com/gaurunnati01-dev",
+    liveDemo: "https://github.com/gaurunnati01-dev",
+    logo: "/assets/projects/locomotive-effect.png",
+    image: "/assets/projects/locomotive-effect.png",
     tags: [
       {
         id: 1,
@@ -123,73 +132,67 @@ export const myProjects = [
       },
       {
         id: 2,
-        name: "GSAP",
-        path: "/assets/logos/gsap.svg",
+        name: "CSS3",
+        path: "/assets/logos/css3.svg",
       },
       {
         id: 3,
-        name: "Locomotive Scroll",
-        path: "/assets/logos/locomotive.svg",
-      },
-      {
-        id: 4,
         name: "TailwindCSS",
         path: "/assets/logos/tailwindcss.svg",
       },
     ],
   },
   {
-    id: 4,
-    title: "Work on so many responsive websites which clear concept of mobile view and desktop view ",
+    id: 5,
+    title: "Responsive Web Showcase Suite",
+    category: "Responsive Design",
+    featured: false,
     description:
-      "A visually engaging website leveraging Locomotive Scroll and GSAP for smooth animations and scroll-based interactions.",
+      "A curated suite of modern, mobile-first responsive web layouts adhering strictly to clean design systems and cross-browser consistency.",
     subDescription: [
-      "Utilized smooth scrolling effects and enhanced user experience.",
-      "Implemented  dynamic and interactive UI elements.",
-      "Optimized performance for seamless animations across devices.",
-      "Collaborated with designers to create visually appealing layouts.",
+      "Deep focus on fluid typography, flexbox/grid architecture, and clean breakpoint handling.",
+      "Implemented intuitive navigation, accessible touch targets, and lightweight bundle footprint.",
+      "Designed for optimum performance across ultra-wide monitors down to compact mobile displays.",
     ],
-    href: "public/assets/projects/responsive-site.png",
-    logo: "public/assets/projects/responsive-site.png",
-    image: "public/assets/projects/responsive-site.png",
+    href: "https://github.com/gaurunnati01-dev",
+    liveDemo: "https://github.com/gaurunnati01-dev",
+    logo: "/assets/projects/responsive-site.png",
+    image: "/assets/projects/responsive-site.png",
     tags: [
       {
         id: 1,
-        name: "HTML-5",
+        name: "HTML5",
         path: "/assets/logos/html5.svg",
       },
       {
         id: 2,
-        name: "CSS",
-        path: "/assets/logos/css.svg",
+        name: "CSS3",
+        path: "/assets/logos/css3.svg",
       },
       {
         id: 3,
         name: "Git",
         path: "/assets/logos/git.svg",
       },
-     
     ],
   },
   {
-    id: 5,
-    title: "Expression detector moody player",
+    id: 6,
+    title: "Expression Detector Moody Player",
+    category: "AI & Full-Stack",
+    featured: true,
     description:
-      "A fully customizable  theme optimized for facial expression detection and mood-based music playback.",
+      "An intelligent music companion that analyzes facial expressions in real-time using computer vision and suggests tailored music playlists.",
     subDescription: [
-      "Developed a responsive application using HTML5, CSS3, and JavaScript as a frontend.",
-      "developed a backend using node.js and Express.",
-      "Developed a facial expression recognition module using TensorFlow.js.",
-      "Integrated Tailwind CSS for modern styling and UI enhancements.",
-      "Used TensorFlow.js for real-time facial expression analysis.",
-      "Use MongoDB for the database",
-      "Integrate the cloud to store the data securely",
-      "Optimized page speed using Vite.js for fast builds.",
-      "Implemented custom widgets and plugin compatibility for extended functionality.",
+      "Developed an interactive frontend in React with Tailwind CSS and modern state management.",
+      "Trained and connected real-time facial emotion recognition pipelines.",
+      "Integrated backend endpoints and database schemas for personalized user sessions.",
+      "Optimized client-side camera inference for minimal latency and high frame rates.",
     ],
-    href: "public/assets/projects/face-detector.png",
-    logo: "public/assets/projects/face-detector.png",
-    image: "public/assets/projects/face-detector.png",
+    href: "https://github.com/gaurunnati01-dev",
+    liveDemo: "https://github.com/gaurunnati01-dev",
+    logo: "/assets/projects/face-detector.png",
+    image: "/assets/projects/face-detector.png",
     tags: [
       {
         id: 1,
@@ -211,25 +214,24 @@ export const myProjects = [
         name: "Vite.js",
         path: "/assets/logos/vitejs.svg",
       },
-       {
-        id: 5,
-        name: "MongoDB",
-        path: "/assets/logos/mongodb.svg",
-      },
     ],
   },
   {
-    id: 6,
-    title: "Kind of todo list in which admin assign task to the employees ",
+    id: 7,
+    title: "Role-Based Task Management System",
+    category: "Full-Stack & Productivity",
+    featured: false,
     description:
-      "A task management system for efficient employee task assignment and tracking.",
+      "A role-based workflow manager empowering administrators to create, delegate, and monitor organizational tasks assigned to employees.",
     subDescription: [
-      "Developed that management system using html,css,react,vite plugin",
-            "Developed a local storage for the backend in which task assign to the emplooyes in the form of array",
+      "Engineered an intuitive dashboard with responsive React components and Tailwind styling.",
+      "Implemented state architecture and local storage persistence for live status tracking.",
+      "Added multi-level status filtering (Pending, In Progress, Completed) and search features.",
     ],
-    href: "public/assets/projects/management-system.png",
-    logo: "public/assets/projects/management-system.png",
-    image: "public/assets/projects/management-system.png",
+    href: "https://github.com/gaurunnati01-dev",
+    liveDemo: "https://github.com/gaurunnati01-dev",
+    logo: "/assets/projects/management-system.png",
+    image: "/assets/projects/management-system.png",
     tags: [
       {
         id: 1,
@@ -238,13 +240,13 @@ export const myProjects = [
       },
       {
         id: 2,
-        name: "HTML",
-        path: "/assets/logos/html.svg",
+        name: "HTML5",
+        path: "/assets/logos/html5.svg",
       },
       {
         id: 3,
-        name: "CSS",
-        path: "/assets/logos/css.svg",
+        name: "CSS3",
+        path: "/assets/logos/css3.svg",
       },
       {
         id: 4,
@@ -257,60 +259,68 @@ export const myProjects = [
 
 export const mySocials = [
   {
-    name: "WhatsApp",
-    href: "",
-    icon: "/assets/socials/whatsApp.svg",
+    name: "LinkedIn",
+    href: "https://www.linkedin.com/in/unnatigaur01-developer",
+    icon: "/assets/socials/linkedIn.svg",
   },
-  
+  {
+    name: "GitHub",
+    href: "https://github.com/gaurunnati01-dev",
+    icon: "/assets/logos/github.svg",
+  },
   {
     name: "Instagram",
-    href: "",
+    href: "https://www.instagram.com/decodedbyunnati/",
     icon: "/assets/socials/instagram.svg",
   },
   {
-    name: "LinkedIn",
-    href: "",
-    icon: "/assets/socials/linkedin.svg",
+    name: "Email",
+    href: "mailto:gaurunnati01@gmail.com",
+    icon: "/assets/socials/whatsApp.svg",
   },
 ];
 
 export const experiences = [
   {
-    title: "final year student of B.tech (C.S)",
-    date: "2022-2026",
+    title: "B.Tech Computer Science Student",
+    date: "2022 – 2026",
     contents: [
-      "I am a final year student of B.tech (C.S). ",
-      "Developed applications,websites and so many landing pages clone to make my skills perfect.",
-      "Do practice on responsiveness and usability of applications using libraries and  frameworks.",
-      "Making my skills perfect as a good problem solver and dedicated to my work",
-      "Continuously enhancing my technical skills and expanding my expertise in modern web development and back-end technologies.",
-      "For being a good full stack developer im still learnig and working on my knowledge "
+      "Final year B.Tech (CS) student — building a strong foundation in data structures, algorithms, software engineering, and web technologies.",
+      "Developed numerous applications, landing page clones, and full-stack projects to sharpen practical engineering skills.",
+      "Practiced responsiveness, accessibility, and cross-browser usability leveraging modern libraries and frameworks.",
+      "Consistently problem-solving and contributing to both personal and collaborative projects.",
+      "Expanding expertise across the full stack — frontend, backend, databases, cloud, and DevOps fundamentals.",
     ],
   },
   {
-    title: " working on self as Front-End Developer",
-     date: "2023-2024",
+    title: "Learning Tech Skills — Self-Directed Development",
+    date: "2023 – 2025",
     contents: [
-      "Building responsive and interactive user interfaces using React and Tailwind CSS.",
-      "Developing reusable components and optimizing application performance.",
-      "Learning advanced JavaScript concepts and state management libraries.",
-      "Learn from scratch means structured language to other advanced languages.",
-      "Continuously enhancing technical skills and expanding expertise in modern web development and front-end technologies.",
+      "Mastered HTML5, CSS3, and advanced JavaScript (ES6+), progressing from fundamentals to complex application patterns.",
+      "Built highly responsive and interactive user interfaces using React.js, Tailwind CSS, and Motion/Framer Motion.",
+      "Developed a deep understanding of React hooks, component lifecycle, and state management with Context API and Zustand.",
+      "Explored backend fundamentals — Node.js, Express.js, REST API design, authentication, and middleware architecture.",
+      "Worked with databases including MongoDB and MySQL, learning schema design, querying, and ORM usage.",
+      "Practiced version control workflows with Git and GitHub — branching, PRs, and collaborative development.",
+      "Built multiple clone projects (Rejouice, K72 Agency, GTA-5 Landing Page) to study real-world UI/UX patterns.",
+      "Continuously learning and experimenting with animation libraries (GSAP, Locomotive Scroll, Three.js) to push creative boundaries.",
     ],
   },
   {
-    title: "Working on self as Back-End Developer",
-    date: "2025-Present",
+    title: "Full-Stack Developer Intern — MOUTUPS",
+    date: "2025 – 2026",
     contents: [
-      "Enhancing back-end development skills through self-directed projects and continuous learning.",
-      "Developing secure APIs and ensuring data privacy.",
-      "Implementing authentication and authorization mechanisms to safeguard user data.",
-      "Exploring cloud services and containerization for scalable back-end solutions.",
-      "Working on integrating microservices architecture for improved scalability and maintainability.",
-      "Continuously learning and adapting to new back-end technologies and best practices."
+      "Working as a Full-Stack Intern at MOUTUPS — a dynamic product and design studio focused on building innovative web experiences.",
+      "Collaborating with cross-functional teams including designers, product managers, and senior engineers on live production projects.",
+      "Developing and maintaining scalable full-stack web applications using React.js on the frontend and Node.js/Express.js on the backend.",
+      "Integrating RESTful APIs, designing efficient data models, and working with cloud-hosted databases in real-world production environments.",
+      "Participating actively in code reviews, sprint planning, stand-ups, and agile delivery cycles to ship features iteratively.",
+      "Implementing authentication systems, role-based access control, and secure data handling in line with industry best practices.",
+      "Contributing to UI component libraries and design systems, ensuring visual consistency and high-quality user experiences across products.",
+      "Gaining hands-on exposure to deployment pipelines, CI/CD workflows, and cloud infrastructure fundamentals (AWS/Vercel/Render).",
+      "Deepening expertise in performance optimization, debugging, and writing maintainable, production-ready code.",
     ],
   },
-  
 ];
 export const reviews = [
   {

@@ -2,6 +2,8 @@ import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import Alert from "../components/Alert";
 import { Particles } from "../components/Particles";
+import { Mail, MessageSquare, User, Send } from "lucide-react";
+
 const Contact = () => {
   const [formData, setFormData] = useState({
     name: "",
@@ -12,6 +14,7 @@ const Contact = () => {
   const [showAlert, setShowAlert] = useState(false);
   const [alertType, setAlertType] = useState("success");
   const [alertMessage, setAlertMessage] = useState("");
+
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
@@ -26,15 +29,13 @@ const Contact = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsLoading(true);
-
     try {
-      console.log("From submitted:", formData);
       await emailjs.send(
         "service_79b0nyj",
         "template_17us8im",
         {
           from_name: formData.name,
-          to_name: "Unnati Gaur ",
+          to_name: "Unnati Gaur",
           from_email: formData.email,
           to_email: "gaurunnati01@gmail.com",
           message: formData.message,
@@ -43,88 +44,125 @@ const Contact = () => {
       );
       setIsLoading(false);
       setFormData({ name: "", email: "", message: "" });
-      showAlertMessage("success", "You message has been sent!");
+      showAlertMessage("success", "Your message has been sent!");
     } catch (error) {
       setIsLoading(false);
       console.log(error);
-      showAlertMessage("danger", "Somthing went wrong!");
+      showAlertMessage("danger", "Something went wrong!");
     }
   };
+
   return (
-    <section className="relative flex items-center c-space section-spacing">
+    <section className="relative flex items-center justify-center min-h-screen c-space section-spacing" id="contact" style={{ scrollMarginTop: "60px" }}>
       <Particles
         className="absolute inset-0 -z-50"
-        quantity={100}
+        quantity={80}
         ease={80}
         color={"#ffffff"}
         refresh
       />
       {showAlert && <Alert type={alertType} text={alertMessage} />}
-      <div className="flex flex-col items-center justify-center max-w-md p-5 mx-auto border border-white/10 rounded-2xl bg-primary">
-        <div className="flex flex-col items-start w-full gap-5 mb-10">
+
+      <div className="w-full max-w-lg mx-auto">
+        {/* Header */}
+        <div className="mb-8 text-center sm:text-left">
           <h2 className="text-heading">Let's Talk</h2>
-          <p className="font-normal text-neutral-400">
+          <p className="mt-3 text-sm leading-relaxed text-neutral-400 max-w-md">
             Whether you're looking to build a new website, improve your existing
-            platform, or bring a unique project to life, I'm here to help
+            platform, or bring a unique project to life — I'm here to help.
           </p>
         </div>
-        <form className="w-full" onSubmit={handleSubmit}>
-          <div className="mb-5">
-            <label htmlFor="name" className="feild-label">
-              Full Name
-            </label>
-            <input
-              id="name"
-              name="name"
-              type="text"
-              className="field-input field-input-focus"
-              placeholder="John Doe"
-              autoComplete="name"
-              value={formData.name}
-              onChange={handleChange}
-              required
-            />
+
+        {/* Contact Card */}
+        <div className="p-5 sm:p-8 border border-white/10 rounded-2xl bg-midnight/60 backdrop-blur-md shadow-2xl">
+          <form className="w-full space-y-5" onSubmit={handleSubmit}>
+            {/* Name field */}
+            <div>
+              <label htmlFor="name" className="flex items-center gap-1.5 mb-2 text-xs font-medium text-neutral-300 uppercase tracking-wider">
+                <User className="w-3.5 h-3.5 text-white" />
+                Full Name
+              </label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                className="field-input field-input-focus"
+                placeholder="Your name"
+                autoComplete="name"
+                value={formData.name}
+                onChange={handleChange}
+                required
+              />
+            </div>
+
+            {/* Email field */}
+            <div>
+              <label htmlFor="email" className="flex items-center gap-1.5 mb-2 text-xs font-medium text-neutral-300 uppercase tracking-wider">
+                <Mail className="w-3.5 h-3.5 text-white" />
+                Email Address
+              </label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                className="field-input field-input-focus"
+                placeholder="gaurunnati01@gmail.com"
+                autoComplete="email"
+                value={formData.email}
+                onChange={handleChange}
+                required
+              />
+            </div>
+
+            {/* Message field */}
+            <div>
+              <label htmlFor="message" className="flex items-center gap-1.5 mb-2 text-xs font-medium text-neutral-300 uppercase tracking-wider">
+                <MessageSquare className="w-3.5 h-3.5 text-white" />
+                Message
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                className="field-input field-input-focus resize-none"
+                placeholder="Tell me about your project or idea..."
+                value={formData.message}
+                onChange={handleChange}
+                required
+              />
+            </div>
+
+            {/* Submit */}
+            <button
+              type="submit"
+              disabled={isLoading}
+              className="w-full flex items-center justify-center gap-2 px-4 py-3 text-sm sm:text-base font-semibold rounded-xl cursor-pointer transition-all duration-200 bg-gradient-to-r from-royal to-lavender hover:opacity-90 hover:shadow-lg hover:shadow-royal/30 disabled:opacity-60 disabled:cursor-not-allowed"
+            >
+              {isLoading ? (
+                <>
+                  <div className="w-4 h-4 border-2 border-white/40 border-t-white rounded-full animate-spin" />
+                  Sending...
+                </>
+              ) : (
+                <>
+                  <Send className="w-4 h-4" />
+                  Send Message
+                </>
+              )}
+            </button>
+          </form>
+
+          {/* Divider */}
+          <div className="mt-7 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-neutral-500">
+            <span>Reach me directly at</span>
+            <a
+              href="mailto:gaurunnati01@gmail.com"
+              className="text-neutral-300 hover:text-white transition-colors font-medium"
+            >
+              gaurunnati01@gmail.com
+            </a>
           </div>
-          <div className="mb-5">
-            <label htmlFor="email" className="feild-label">
-              Email
-            </label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              className="field-input field-input-focus"
-              placeholder="JohnDoe@email.com"
-              autoComplete="email"
-              value={formData.email}
-              onChange={handleChange}
-              required
-            />
-          </div>
-          <div className="mb-5">
-            <label htmlFor="message" className="feild-label">
-              Message
-            </label>
-            <textarea
-              id="message"
-              name="message"
-              type="text"
-              rows="4"
-              className="field-input field-input-focus"
-              placeholder="Share your thoughts..."
-              autoComplete="message"
-              value={formData.message}
-              onChange={handleChange}
-              required
-            />
-          </div>
-          <button
-            type="submit"
-            className="w-full px-1 py-3 text-lg text-center rounded-md cursor-pointer bg-radial from-lavender to-royal hover-animation"
-          >
-            {!isLoading ? "Send" : "Sending..."}
-          </button>
-        </form>
+        </div>
       </div>
     </section>
   );

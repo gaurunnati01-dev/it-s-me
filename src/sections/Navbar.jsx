@@ -1,73 +1,79 @@
 import { useState } from "react";
 import { motion } from "motion/react";
-function Navigation() {
+
+function Navigation({ onClose }) {
+  const links = [
+    { label: "Home", href: "#home" },
+    { label: "About", href: "#about" },
+    { label: "Projects", href: "#projects" },
+    { label: "Experience", href: "#experience" },
+    { label: "Contact", href: "#contact" },
+  ];
+
   return (
     <ul className="nav-ul">
-      <li className="nav-li">
-        <a className="nav-link" href="#home">
-          Home
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="#about">
-          About
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="#projects">
-          projects
-        </a>
-      </li>
-      <li className="nav-li">
-        <a className="nav-link" href="#contact">
-          Contact
-        </a>
-      </li>
-        <li className="nav-li">
-        <a className="nav-link" href="https://github.com/gaurunnati01-dev">
-          GitHub
-        </a>
-      </li>
+      {links.map(({ label, href }) => (
+        <li key={label} className="nav-li">
+          <a
+            className="nav-link"
+            href={href}
+            onClick={onClose}
+          >
+            {label}
+          </a>
+        </li>
+      ))}
     </ul>
   );
 }
+
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const close = () => setIsOpen(false);
+
   return (
-    <div className="fixed inset-x-0 z-20 w-full backdrop-blur-lg bg-primary/40">
+    <div className="fixed inset-x-0 z-50 w-full backdrop-blur-lg bg-primary/40 border-b border-white/5">
       <div className="mx-auto c-space max-w-7xl">
-        <div className="flex items-center justify-between py-2 sm:py-0">
+        <div className="flex items-center justify-between py-3 sm:py-0">
+          {/* Brand */}
           <a
-            href="/"
-            className="text-xl font-bold transition-colors text-neutral-400 hover:text-white"
+            href="#home"
+            className="text-xl font-bold transition-colors text-neutral-200 hover:text-white tracking-tight"
           >
-            Unnati Gaur
+            Unnati<span className="text-aqua">Gaur</span>
           </a>
+
+          {/* Hamburger (mobile) */}
           <button
             onClick={() => setIsOpen(!isOpen)}
+            aria-label="Toggle menu"
             className="flex cursor-pointer text-neutral-400 hover:text-white focus:outline-none sm:hidden"
           >
             <img
-              src={isOpen ? "assets/close.svg" : "assets/menu.svg"}
+              src={isOpen ? "/assets/close.svg" : "/assets/menu.svg"}
               className="w-6 h-6"
               alt="toggle"
             />
           </button>
+
+          {/* Desktop nav */}
           <nav className="hidden sm:flex">
-            <Navigation />
+            <Navigation onClose={close} />
           </nav>
         </div>
       </div>
+
+      {/* Mobile dropdown */}
       {isOpen && (
         <motion.div
-          className="block overflow-hidden text-center sm:hidden"
-          initial={{ opacity: 0, x: -10 }}
-          animate={{ opacity: 1, x: 0 }}
-          style={{ maxHeight: "100vh" }}
-          transition={{ duration: 1 }}
+          className="block overflow-hidden text-center sm:hidden border-t border-white/10"
+          initial={{ opacity: 0, y: -8 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -8 }}
+          transition={{ duration: 0.2 }}
         >
-          <nav className="pb-5">
-            <Navigation />
+          <nav className="pb-5 pt-2">
+            <Navigation onClose={close} />
           </nav>
         </motion.div>
       )}
