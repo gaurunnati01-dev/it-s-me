@@ -260,6 +260,51 @@ export const myProjects = [
       },
     ],
   },
+  {
+    id: 8,
+    title: "UPI Sentinel Core — Real-Time Fraud Detection",
+    category: "AI & Full-Stack",
+    featured: true,
+    description:
+      "An enterprise-grade, low-latency (< 5ms) fraud prevention switch for real-time Unified Payments Interface (UPI) transactions powered by a multi-model Machine Learning ensemble and SHAP explainability.",
+    subDescription: [
+      "Engineered a Hybrid Consensus ML Engine combining Random Forest (96.8% accuracy, 0.974 AUC-ROC), Deep Neural Network MLP, SVM, Decision Tree, and Logistic Regression.",
+      "Integrated SHAP local explainability to decompose each transaction score into transparent risk attributions.",
+      "Built production fintech tools: Bank IFSC verification, Great-Circle Haversine Geo-Velocity impossible-travel detection, and VPA security scanning.",
+      "Deployed on Render with Flask 3.0, TensorFlow 2.13, Scikit-Learn, and a high-contrast institutional financial interface.",
+    ],
+    href: "https://upi-fraud-detection.onrender.com",
+    liveDemo: "https://upi-fraud-detection.onrender.com",
+    logo: "/assets/projects/face-detector.png",
+    image: "/assets/projects/face-detector.png",
+    tags: [
+      {
+        id: 1,
+        name: "Python / Flask",
+        path: "/assets/logos/javascript.svg",
+      },
+      {
+        id: 2,
+        name: "TensorFlow",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "Scikit-Learn",
+        path: "/assets/logos/html5.svg",
+      },
+      {
+        id: 4,
+        name: "HTML5 & CSS3",
+        path: "/assets/logos/css3.svg",
+      },
+      {
+        id: 5,
+        name: "Git",
+        path: "/assets/logos/git.svg",
+      },
+    ],
+  },
 ];
 
 export const mySocials = [
@@ -282,6 +327,51 @@ export const mySocials = [
     name: "Email",
     href: "mailto:gaurunnati01@gmail.com",
     icon: "/assets/socials/whatsApp.svg",
+  },
+  {
+    id: 8,
+    title: "UPI Sentinel Core — Real-Time Fraud Detection",
+    category: "AI & Full-Stack",
+    featured: true,
+    description:
+      "An enterprise-grade, low-latency (< 5ms) fraud prevention switch for real-time Unified Payments Interface (UPI) transactions powered by a multi-model Machine Learning ensemble and SHAP explainability.",
+    subDescription: [
+      "Engineered a Hybrid Consensus ML Engine combining Random Forest (96.8% accuracy, 0.974 AUC-ROC), Deep Neural Network MLP, SVM, Decision Tree, and Logistic Regression.",
+      "Integrated SHAP local explainability to decompose each transaction score into transparent risk attributions.",
+      "Built production fintech tools: Bank IFSC verification, Great-Circle Haversine Geo-Velocity impossible-travel detection, and VPA security scanning.",
+      "Deployed on Render with Flask 3.0, TensorFlow 2.13, Scikit-Learn, and a high-contrast institutional financial interface.",
+    ],
+    href: "https://upi-fraud-detection.onrender.com",
+    liveDemo: "https://upi-fraud-detection.onrender.com",
+    logo: "/assets/projects/face-detector.png",
+    image: "/assets/projects/face-detector.png",
+    tags: [
+      {
+        id: 1,
+        name: "Python / Flask",
+        path: "/assets/logos/javascript.svg",
+      },
+      {
+        id: 2,
+        name: "TensorFlow",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "Scikit-Learn",
+        path: "/assets/logos/html5.svg",
+      },
+      {
+        id: 4,
+        name: "HTML5 & CSS3",
+        path: "/assets/logos/css3.svg",
+      },
+      {
+        id: 5,
+        name: "Git",
+        path: "/assets/logos/git.svg",
+      },
+    ],
   },
 ];
 
@@ -324,6 +414,51 @@ export const experiences = [
       "Contributing to UI component libraries and design systems, ensuring visual consistency and high-quality user experiences across products.",
       "Gaining hands-on exposure to deployment pipelines, CI/CD workflows, and cloud infrastructure fundamentals (AWS/Vercel/Render).",
       "Deepening expertise in performance optimization, debugging, and writing maintainable, production-ready code.",
+    ],
+  },
+  {
+    id: 8,
+    title: "UPI Sentinel Core — Real-Time Fraud Detection",
+    category: "AI & Full-Stack",
+    featured: true,
+    description:
+      "An enterprise-grade, low-latency (< 5ms) fraud prevention switch for real-time Unified Payments Interface (UPI) transactions powered by a multi-model Machine Learning ensemble and SHAP explainability.",
+    subDescription: [
+      "Engineered a Hybrid Consensus ML Engine combining Random Forest (96.8% accuracy, 0.974 AUC-ROC), Deep Neural Network MLP, SVM, Decision Tree, and Logistic Regression.",
+      "Integrated SHAP local explainability to decompose each transaction score into transparent risk attributions.",
+      "Built production fintech tools: Bank IFSC verification, Great-Circle Haversine Geo-Velocity impossible-travel detection, and VPA security scanning.",
+      "Deployed on Render with Flask 3.0, TensorFlow 2.13, Scikit-Learn, and a high-contrast institutional financial interface.",
+    ],
+    href: "https://upi-fraud-detection.onrender.com",
+    liveDemo: "https://upi-fraud-detection.onrender.com",
+    logo: "/assets/projects/face-detector.png",
+    image: "/assets/projects/face-detector.png",
+    tags: [
+      {
+        id: 1,
+        name: "Python / Flask",
+        path: "/assets/logos/javascript.svg",
+      },
+      {
+        id: 2,
+        name: "TensorFlow",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "Scikit-Learn",
+        path: "/assets/logos/html5.svg",
+      },
+      {
+        id: 4,
+        name: "HTML5 & CSS3",
+        path: "/assets/logos/css3.svg",
+      },
+      {
+        id: 5,
+        name: "Git",
+        path: "/assets/logos/git.svg",
+      },
     ],
   },
 ];
@@ -375,5 +510,50 @@ export const reviews = [
     username: "@eve",
     body: "So glad I found this. It has changed the game for me.",
     img: "https://robohash.org/eve",
+  },
+  {
+    id: 8,
+    title: "UPI Sentinel Core — Real-Time Fraud Detection",
+    category: "AI & Full-Stack",
+    featured: true,
+    description:
+      "An enterprise-grade, low-latency (< 5ms) fraud prevention switch for real-time Unified Payments Interface (UPI) transactions powered by a multi-model Machine Learning ensemble and SHAP explainability.",
+    subDescription: [
+      "Engineered a Hybrid Consensus ML Engine combining Random Forest (96.8% accuracy, 0.974 AUC-ROC), Deep Neural Network MLP, SVM, Decision Tree, and Logistic Regression.",
+      "Integrated SHAP local explainability to decompose each transaction score into transparent risk attributions.",
+      "Built production fintech tools: Bank IFSC verification, Great-Circle Haversine Geo-Velocity impossible-travel detection, and VPA security scanning.",
+      "Deployed on Render with Flask 3.0, TensorFlow 2.13, Scikit-Learn, and a high-contrast institutional financial interface.",
+    ],
+    href: "https://upi-fraud-detection.onrender.com",
+    liveDemo: "https://upi-fraud-detection.onrender.com",
+    logo: "/assets/projects/face-detector.png",
+    image: "/assets/projects/face-detector.png",
+    tags: [
+      {
+        id: 1,
+        name: "Python / Flask",
+        path: "/assets/logos/javascript.svg",
+      },
+      {
+        id: 2,
+        name: "TensorFlow",
+        path: "/assets/logos/react.svg",
+      },
+      {
+        id: 3,
+        name: "Scikit-Learn",
+        path: "/assets/logos/html5.svg",
+      },
+      {
+        id: 4,
+        name: "HTML5 & CSS3",
+        path: "/assets/logos/css3.svg",
+      },
+      {
+        id: 5,
+        name: "Git",
+        path: "/assets/logos/git.svg",
+      },
+    ],
   },
 ];
