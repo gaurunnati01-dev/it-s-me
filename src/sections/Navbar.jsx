@@ -40,7 +40,7 @@ const Navbar = () => {
             href="#home"
             className="text-xl font-bold transition-colors text-neutral-200 hover:text-white tracking-tight"
           >
-            Unnati<span className="text-aqua">Gaur</span>
+            Unnati Gaur
           </a>
 
           {/* Hamburger (mobile) */}
