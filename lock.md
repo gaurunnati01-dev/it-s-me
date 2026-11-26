@@ -171,6 +171,15 @@
 
 ---
 
+### J. Project Card Update: Aura — Mood-Based Music Player
+1. **Replaced AI & Full-Stack card**:
+   - Replaced old "Expression Detector Moody Player" card with **Aura — Mood-Based Music Player**.
+   - Added live URL: `https://aura-sync-music-player.onrender.com`.
+   - Captured and added clean screenshot `public/assets/projects/aura-sync-music-player.png`.
+   - Highlighted real-time mood & gesture scanning (`face-api.js`), persistent player controls, dynamic stations, and AI music companion.
+
+---
+
 ## 4. Verification & Build Status
 - **Build Command**: `npm run build`
 - **Bundler**: Vite v6.1.1
