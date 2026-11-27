@@ -263,7 +263,7 @@ export const myProjects = [
   {
     id: 8,
     title: "UPI Sentinel Core — Real-Time Fraud Detection",
-    category: "AI & Full-Stack",
+    category: "Fraud Detection & Full-Stack",
     featured: true,
     description:
       "An enterprise-grade, low-latency (< 5ms) fraud prevention switch for real-time Unified Payments Interface (UPI) transactions powered by a multi-model Machine Learning ensemble and SHAP explainability.",
@@ -275,8 +275,8 @@ export const myProjects = [
     ],
     href: "https://upi-fraud-detection.onrender.com",
     liveDemo: "https://upi-fraud-detection.onrender.com",
-    logo: "/assets/projects/face-detector.png",
-    image: "/assets/projects/face-detector.png",
+    logo: "/assets/projects/upi-fraud-detection.png",
+    image: "/assets/projects/upi-fraud-detection.png",
     tags: [
       {
         id: 1,
