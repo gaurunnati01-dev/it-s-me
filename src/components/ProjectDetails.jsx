@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { X, ExternalLink, CheckCircle2, Tag } from "lucide-react";
 
@@ -9,6 +9,7 @@ const ProjectDetails = ({
   image,
   tags,
   href,
+  repoUrl,
   closeModal,
 }) => {
   useEffect(() => {
@@ -111,15 +112,26 @@ const ProjectDetails = ({
                 </div>
               </div>
 
-              {/* Action button */}
-              <div className="flex items-center justify-end pt-4 border-t border-white/10">
+              {/* Action buttons */}
+              <div className="flex flex-wrap items-center justify-end gap-3 pt-4 border-t border-white/10">
+                {repoUrl && repoUrl !== href && (
+                  <a
+                    href={repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center w-full sm:w-auto gap-2 px-4 py-2.5 text-sm font-medium text-neutral-200 transition-all rounded-xl border border-white/15 bg-white/5 hover:bg-white/15"
+                  >
+                    <span>Source Repo</span>
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                )}
                 <a
                   href={href || "https://github.com/gaurunnati01-dev"}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center w-full sm:w-auto gap-2 px-5 py-2.5 text-sm font-medium text-white transition-all rounded-xl bg-gradient-to-r from-royal to-indigo hover:opacity-95 shadow-md shadow-royal/20"
                 >
-                  <span>Visit Live Project</span>
+                  <span>{href && href.includes("github.com") ? "View Repository" : "Visit Live Project"}</span>
                   <ExternalLink className="w-4 h-4" />
                 </a>
               </div>

@@ -1,9 +1,8 @@
-import React, { useState, useMemo } from "react";
+import { useState, useMemo } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import confetti from "canvas-confetti";
 import {
   ExternalLink,
-  Sparkles,
   Layers,
   LayoutGrid,
   List,
@@ -339,6 +338,7 @@ const Projects = () => {
           image={activeModalProject.image}
           tags={activeModalProject.tags}
           href={activeModalProject.href}
+          repoUrl={activeModalProject.repoUrl}
           closeModal={() => setActiveModalProject(null)}
         />
       )}

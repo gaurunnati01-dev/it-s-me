@@ -20,8 +20,7 @@ const About = () => {
           <div className="z-10 relative p-2">
             <p className="headtext font-bold text-white">Hello, I'm Unnati Gaur</p>
             <p className="subtext text-neutral-300">
-              At present, I am developing my frontend and backend development
-              skills to deliver dynamic software and responsive web applications with clean, intuitive architecture.
+              Full-Stack Developer, AI Engineer & Forward Deployed Engineer — building interactive React/Three.js applications, Node.js APIs, and CI-automated AI workflows under transparent system limits.
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-events-none bottom-0 h-2/3 bg-gradient-to-t from-midnight via-midnight/60 to-transparent" />
@@ -62,17 +61,17 @@ const About = () => {
             />
             <Card
               style={{ rotate: "30deg", top: "70%", left: "70%" }}
-              image="/assets/logos/csharp-pink.png"
+              image="/assets/logos/react.svg"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "70%", left: "25%" }}
-              image="/assets/logos/dotnet-pink.png"
+              image="/assets/logos/threejs.svg"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "5%", left: "10%" }}
-              image="/assets/logos/blazor-pink.png"
+              image="/assets/logos/tailwindcss.svg"
               containerRef={grid2Container}
             />
           </div>

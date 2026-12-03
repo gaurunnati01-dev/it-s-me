@@ -5,7 +5,7 @@ import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 
 export default [
-  { ignores: ['dist'] },
+  { ignores: ['dist', 'UI-clone-of-rejouice-', 'gaurunnati01-dev.github.io', 'gaurunnati01-dev', 'my-3d-portfolio', 'management-system-in-small-group', 'face-expression-detector-music-player', 'MobileApp', 'demo-portfolio', 'GTA-5-landing-page'] },
   {
     files: ['**/*.{js,jsx}'],
     languageOptions: {
