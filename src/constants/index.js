@@ -32,12 +32,12 @@ export const myProjects = [
     description:
       "Role-based operations and workflow portal unifying task delegation, leave accounting, blocker escalation, and shared documents.",
     subDescription: [
-      "Built a unified workflow state machine (DRAFT -> ASSIGNED -> IN_PROGRESS -> SUBMITTED -> COMPLETED) with atomic leave balance tracking.",
-      "Enforced 4-layer RBAC/BOLA authorization (Admin, Manager, Staff, Viewer) with JWT + hashed refresh token rotation.",
-      "19/19 Jest integration tests pass in 4.66s (tests/api.test.js); frontend Vite build compiles cleanly (87.90 kB gzipped JS).",
+      "Built a unified workflow state machine (DRAFT -> ASSIGNED -> IN_PROGRESS -> SUBMITTED -> COMPLETED), executive KPI bar, and CSV exports (/api/export).",
+      "Enforced 4-layer RBAC/BOLA authorization (Admin, Manager, Staff, Viewer) with 1-click demo role login and JWT + hashed refresh token rotation.",
+      "19/19 Jest integration tests pass in 8.72s (tests/api.test.js); frontend Vite build compiles cleanly (88.57 kB gzipped JS) and runs live on Render.",
     ],
-    href: "https://github.com/gaurunnati01-dev/management-system-in-small-group",
-    liveDemo: "https://github.com/gaurunnati01-dev/management-system-in-small-group",
+    href: "https://pravaha-management-system.onrender.com/",
+    liveDemo: "https://pravaha-management-system.onrender.com/",
     repoUrl: "https://github.com/gaurunnati01-dev/management-system-in-small-group",
     logo: "/assets/projects/management-system.png",
     image: "/assets/projects/management-system.png",
