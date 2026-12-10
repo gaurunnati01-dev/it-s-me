@@ -36,10 +36,10 @@ export const Timeline = ({ data }) => {
         {data.map((item, index) => (
           <div
             key={index}
-            className="flex justify-start pt-10 md:pt-32 md:gap-10"
+            className="grid grid-cols-1 md:grid-cols-[290px_1fr] lg:grid-cols-[340px_1fr] md:gap-12 pt-10 md:pt-28 items-start"
           >
             {/* Left column – date & title (desktop only) */}
-            <div className="sticky z-40 self-start top-32 hidden md:flex flex-col items-start md:min-w-[220px] lg:min-w-[280px] pl-6">
+            <div className="sticky z-40 self-start top-32 hidden md:flex flex-col items-start w-full pl-8">
               {/* Timeline dot — original style */}
               <div className="absolute -left-[15px] flex items-center justify-center w-10 h-10 rounded-full bg-midnight">
                 <div className="w-4 h-4 p-2 border rounded-full bg-neutral-800 border-neutral-700" />
@@ -64,7 +64,7 @@ export const Timeline = ({ data }) => {
             </div>
 
             {/* Right column – content */}
-            <div className="relative w-full pl-12 pr-3 sm:pl-14 md:pl-6">
+            <div className="relative w-full pl-12 pr-3 sm:pl-14 md:pl-0">
               {/* Mobile header (shown on phones/tablets) */}
               <div className="flex flex-col mb-5 md:hidden">
                 {/* Timeline dot for mobile — original style */}

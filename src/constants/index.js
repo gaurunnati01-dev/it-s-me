@@ -74,15 +74,15 @@ export const myProjects = [
   },
   {
     id: 4,
-    title: "Chaudhary Mobile Centre (MobileApp)",
+    title: "U-GAUR — Everyday E-Commerce App",
     category: "E-Commerce & Full-Stack",
     featured: true,
     description:
-      "Multi-route mobile device retail storefront and repair service platform live on Vercel with cart checkout, category filters, and dark/light theming.",
+      "Amazon/Flipkart-inspired storefront live on Vercel featuring live DummyJSON API hydration, pincode SLA verification, EMI calculators, and Pond Ripple / Photo Trail / 3D Book Flip animations.",
     subDescription: [
-      "Implemented dark/light Material UI theming, animated promotional hero slider, and multi-category product filtering.",
-      "Engineered AuthContext and CartContext flows covering ProductDetail, Offers, Cart, Checkout, and RepairService booking.",
-      "Resolved ESLint preset blockers and SPA wildcard routing for clean Vercel deployment (257.88 kB gzipped main.js).",
+      "Engineered a warm editorial light palette (#FAF7F2, #C85A17 accent) with SF Pro Display typography and interactive homepage motion scenes.",
+      "Integrated live DummyJSON product API with offline catalog fallback, 2-product side-by-side comparison tray, and instant pincode delivery/COD estimator.",
+      "Built persistent Context API cart state and repair booking workflows with zero-error React 18 production build (243.69 kB gzipped main.js).",
     ],
     href: "https://chaudhary-mobile-centre.vercel.app/",
     liveDemo: "https://chaudhary-mobile-centre.vercel.app/",
@@ -226,7 +226,7 @@ export const experiences = [
     ],
   },
   {
-    title: "B.Tech CSE — Kothiwal Institute of Technology and Professional Studies (KITPS), Moradabad (AKTU)",
+    title: "B.Tech CSE — Dr. A.P.J. Abdul Kalam Technical University, Uttar Pradesh, Lucknow",
     date: "Aug. 2022 – May 2026",
     contents: [
       "Completed Bachelor of Technology in Computer Science & Engineering with CGPA 7.45 / 10 (74.5%, First Division).",
