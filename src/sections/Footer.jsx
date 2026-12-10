@@ -8,7 +8,14 @@ const Footer = () => {
         <p>|</p>
         <p>Privacy Policy</p>
       </div>
-      <div className="flex gap-4">
+      <div className="flex flex-wrap items-center gap-3">
+        <a
+          href="/Unnati_Gaur_Resume.pdf"
+          download="Unnati_Gaur_Resume.pdf"
+          className="px-3.5 py-1.5 text-xs font-medium text-white rounded-full border border-white/15 bg-white/10 hover:bg-white/20 transition-all"
+        >
+          Resume (PDF) ↓
+        </a>
         {mySocials.map((social, index) => (
           <a
             href={social.href}

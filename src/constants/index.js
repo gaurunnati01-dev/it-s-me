@@ -216,20 +216,22 @@ export const mySocials = [
 
 export const experiences = [
   {
-    title: "Full-Stack Developer Intern — MOUTUPS",
-    date: "2025 – 2026",
+    title: "Full-Stack Intern — Moutups (Bangalore · Remote)",
+    date: "Aug. 2025 – Oct. 2026",
     contents: [
-      "Engineered responsive React.js UI modules and RESTful Node.js/Express endpoints in agile product sprints.",
-      "Implemented JWT authentication flows, role-based access control (RBAC), and structured database schemas.",
-      "Participated in peer code reviews, shared UI standardization, and deployment verification.",
+      "Built and maintained 5+ responsive UI components and features for B2B and B2C portals using React and React Native.",
+      "Developed frontend screens and backend integrations for a live Progressive Web App (PWA) and a job recruiter application.",
+      "Built 7+ backend services and API integrations with Node.js, Express, and Python, connecting frontend flows to SQL data.",
+      "Fixed 50+ bugs and improved performance of JavaScript and AWS-based features by 95%; collaborated across product, QA, and design teams.",
     ],
   },
   {
-    title: "B.Tech in Computer Science & Engineering",
-    date: "2022 – 2026",
+    title: "B.Tech CSE — Kothiwal Institute of Technology and Professional Studies (KITPS), Moradabad (AKTU)",
+    date: "Aug. 2022 – May 2026",
     contents: [
-      "Completed undergraduate B.Tech in CSE with foundations in data structures, algorithms, DBMS, and web architecture.",
-      "Built full-stack web apps, browser computer-vision integrations, and CI-automated portfolios across 8+ repositories.",
+      "Completed Bachelor of Technology in Computer Science & Engineering with CGPA 7.45 / 10 (74.5%, First Division).",
+      "Core coursework in Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks, Software Engineering, and Machine Learning.",
+      "Engineered full-stack web apps, browser computer-vision integrations (face-api.js, MediaPipe), and CI-automated portfolios across 8+ repositories.",
     ],
   },
 ];
