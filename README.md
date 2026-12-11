@@ -1,6 +1,6 @@
 # 🚀 3D Developer Portfolio — Unnati Gaur
 
-A modern, highly interactive, and responsive 3D developer portfolio built with **React**, **Three.js**, **TailwindCSS**, and **Motion effects** — designed to creatively showcase full-stack projects, design systems, and engineering milestones.
+**SDE · Full-Stack Developer · AI Engineer · Forward Deployed Engineer (FDE)** — A modern, highly interactive, and responsive 3D developer portfolio built with **React**, **Three.js**, **TailwindCSS**, and **Motion effects** to showcase production full-stack systems, applied AI pipelines, and engineering milestones (including completed Full-Stack Internship at **Moutups**).
 
 ![Portfolio Preview](./public/assets/projects/hero-preview.jpg)
 
@@ -101,7 +101,7 @@ npm run build
 - **Hero**: Fullscreen space theme featuring a floating 3D astronaut that tracks cursor movements in real-time.
 - **About**: Interactive Bento grid displaying design patterns, engineering principles, interactive globe, and orbiting skill framework icons.
 - **Projects**: Searchable showcase featuring UI clones (*Rejouice*, *K72*, *GTA-5*), AI facial expression recognition, and full-stack management tools.
-- **Experience**: Clean timeline tracing academic milestones (B.Tech CS 2022–2026), full-stack skill building (2023–2025), and live production internship work at **MOUTUPS** (2025–2026).
+- **Experience**: Clean timeline tracing academic milestones (B.Tech CS 2022–2026), full-stack skill building (2023–2025), and completed live production internship work at **MOUTUPS** (2025–2026); open to full-time **SDE, Full-Stack Developer, AI Engineer & FDE** roles.
 - **Contact**: Minimalist direct contact form linked directly to inbox.
 
 ---

@@ -20,7 +20,7 @@ const About = () => {
           <div className="z-10 relative p-2">
             <p className="headtext font-bold text-white">Hello, I'm Unnati Gaur</p>
             <p className="subtext text-neutral-300">
-              Full-Stack Developer, AI Engineer & Forward Deployed Engineer — building interactive React/Three.js applications, Node.js APIs, and CI-automated AI workflows under transparent system limits.
+              SDE, Full-Stack Developer, AI Engineer &amp; Forward Deployed Engineer (FDE) — B.Tech CSE &apos;26 &amp; former Full-Stack Intern at Moutups (completed). Building React/Next.js/Three.js apps, Node.js APIs, and AI workflows under transparent system limits; open to full-time SDE, AI &amp; FDE roles.
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-events-none bottom-0 h-2/3 bg-gradient-to-t from-midnight via-midnight/60 to-transparent" />

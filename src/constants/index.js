@@ -216,7 +216,7 @@ export const mySocials = [
 
 export const experiences = [
   {
-    title: "Full-Stack Intern — Moutups (Bangalore · Remote)",
+    title: "Full-Stack Intern (Completed) — Moutups (Bangalore · Remote)",
     date: "Aug. 2025 – Oct. 2026",
     contents: [
       "Built and maintained 5+ responsive UI components and features for B2B and B2C portals using React and React Native.",
