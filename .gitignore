@@ -1,6 +1,11 @@
 /node_modules
 dist/
 docs/
+lock.md
+alltime.md
+.env
+.env.*
+!.env.example
 gaurunnati01-dev/
 gaurunnati01-dev.github.io/
 UI-clone-of-rejouice-/

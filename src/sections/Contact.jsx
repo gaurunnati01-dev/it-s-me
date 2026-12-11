@@ -29,10 +29,26 @@ const Contact = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsLoading(true);
+    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+    if (!serviceId || !templateId || !publicKey) {
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${formData.name}`);
+      const body = encodeURIComponent(
+        `Name: ${formData.name}\nEmail: ${formData.email}\n\n${formData.message}`
+      );
+      window.location.href = `mailto:gaurunnati01@gmail.com?subject=${subject}&body=${body}`;
+      setIsLoading(false);
+      setFormData({ name: "", email: "", message: "" });
+      showAlertMessage("success", "Opened your mail client to send the message directly.");
+      return;
+    }
+
     try {
       await emailjs.send(
-        "service_79b0nyj",
-        "template_17us8im",
+        serviceId,
+        templateId,
         {
           from_name: formData.name,
           to_name: "Unnati Gaur",
@@ -40,14 +56,14 @@ const Contact = () => {
           to_email: "gaurunnati01@gmail.com",
           message: formData.message,
         },
-        "pn-Bw_mS1_QQdofuV"
+        publicKey
       );
       setIsLoading(false);
       setFormData({ name: "", email: "", message: "" });
       showAlertMessage("success", "Your message has been sent!");
     } catch (error) {
       setIsLoading(false);
-      console.log(error);
+      console.error(error);
       showAlertMessage("danger", "Something went wrong!");
     }
   };

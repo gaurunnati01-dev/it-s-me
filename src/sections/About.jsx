@@ -81,7 +81,7 @@ const About = () => {
           <div className="z-10 w-full sm:w-[55%]">
             <p className="headtext font-bold text-white">Time Zone & Location</p>
             <p className="subtext text-neutral-300">
-              Based in India (IST), open to worldwide remote collaborations and agile global teams.
+              Based in India (IST), collaborating with agile engineering teams across Bangalore and pan-India.
             </p>
           </div>
           <figure className="absolute -right-10 -bottom-10 sm:right-0 sm:top-4 opacity-80 sm:opacity-100 pointer-events-none">

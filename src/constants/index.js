@@ -78,14 +78,14 @@ export const myProjects = [
     category: "E-Commerce & Full-Stack",
     featured: true,
     description:
-      "Amazon/Flipkart-inspired storefront powered by a 194-item live catalog API, India Postal Pincode ETA lookup, variant selectors, Lightning Deals, and Pond Ripple / Photo Trail / 3D Book Flip animations.",
+      "Amazon/Flipkart-inspired storefront powered by a 194-item live catalog API, India Postal Pincode ETA lookup, variant selectors, Lightning Deals, and an interactive UPI/Card Payment Gateway with GST invoice.",
     subDescription: [
       "Engineered a warm editorial light palette (#FAF7F2, #C85A17 accent) with SF Pro Display typography and interactive homepage motion scenes.",
       "Integrated live 194-item DummyJSON catalog API + India Postal Pincode API with offline fallback, variant choices, Lightning Deals, and 2-product comparison tray.",
-      "Built persistent Wishlist, Cart, Saved-for-Later, and Orders flows with zero-error React 18 production build (zero warnings under CI).",
+      "Built multi-step Checkout with a sandboxed Payment Gateway (UPI QR Intent, Luhn-validated Card / RuPay, Netbanking, 3DS OTP & Failure/Retry idempotency) plus GST receipt & live order tracking.",
     ],
-    href: "https://github.com/gaurunnati01-dev/MobileApp",
-    liveDemo: null,
+    href: "https://ugaur.vercel.app/",
+    liveDemo: "https://ugaur.vercel.app/",
     repoUrl: "https://github.com/gaurunnati01-dev/MobileApp",
     logo: "/assets/projects/mobile-app.png",
     image: "/assets/projects/mobile-app.png",
@@ -216,7 +216,7 @@ export const mySocials = [
 
 export const experiences = [
   {
-    title: "Full-Stack Intern (Completed) — Moutups (Bangalore · Remote)",
+    title: "Full-Stack Intern (Completed) — Moutups (Bangalore)",
     date: "Aug. 2025 – Oct. 2026",
     contents: [
       "Built and maintained 5+ responsive UI components and features for B2B and B2C portals using React and React Native.",
